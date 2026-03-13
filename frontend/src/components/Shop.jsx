@@ -2,6 +2,7 @@ import React from 'react'
 import Layout from './common/Layout'
 import Hero from './common/Hero'
 import ProductImg1 from '../assets/images/Mens/two.jpg'
+import { Link } from 'react-router-dom'
 
 const Shop = () => {
   return (
@@ -60,12 +61,14 @@ const Shop = () => {
               <div className='col-md-3 col-6'>
                 <div className=' product card border-0 shadow'>
                   <div className='card-img'>
-                    <img src={ProductImg1} alt="" className='w-100' />
+                    <Link to="/product">
+                      <img src={ProductImg1} alt="" className='w-100' />
+                    </Link>
                   </div>
                   <div className='card-body pt-3'>
-                    <a href="" className='text-decoration-none text-dark'>
+                    <Link to="/product" className='text-decoration-none text-dark'>
                       <h5 className='card-title'> Blazer</h5>
-                    </a>
+                    </Link>
                     <div className='price'>
                       <span className='text-muted text-decoration-line-through'>$100</span>
                       <span className='ms-2'>$80</span>
@@ -76,12 +79,14 @@ const Shop = () => {
               <div className='col-md-3 col-6'>
                 <div className=' product card border-0 shadow'>
                   <div className='card-img'>
-                    <img src={ProductImg1} alt="" className='w-100' />
+                    <Link to="/product">
+                      <img src={ProductImg1} alt="" className='w-100' />
+                    </Link>
                   </div>
                   <div className='card-body pt-3'>
-                    <a href="" className='text-decoration-none text-dark'>
+                    <Link to="/product" className='text-decoration-none text-dark'>
                       <h5 className='card-title'> Blazer</h5>
-                    </a>
+                    </Link>
                     <div className='price'>
                       <span className='text-muted text-decoration-line-through'>$100</span>
                       <span className='ms-2'>$80</span>
@@ -92,12 +97,14 @@ const Shop = () => {
               <div className='col-md-3 col-6'>
                 <div className=' product card border-0 shadow'>
                   <div className='card-img'>
-                    <img src={ProductImg1} alt="" className='w-100' />
+                    <Link to="/product">
+                      <img src={ProductImg1} alt="" className='w-100' />
+                    </Link>
                   </div>
                   <div className='card-body pt-3'>
-                    <a href="" className='text-decoration-none text-dark'>
+                    <Link to="/product" className='text-decoration-none text-dark'>
                       <h5 className='card-title'> Blazer</h5>
-                    </a>
+                    </Link>
                     <div className='price'>
                       <span className='text-muted text-decoration-line-through'>$100</span>
                       <span className='ms-2'>$80</span>
@@ -108,12 +115,14 @@ const Shop = () => {
               <div className='col-md-3 col-6'>
                 <div className=' product card border-0 shadow'>
                   <div className='card-img'>
-                    <img src={ProductImg1} alt="" className='w-100' />
+                    <Link to="/product">
+                      <img src={ProductImg1} alt="" className='w-100' />
+                    </Link>
                   </div>
                   <div className='card-body pt-3'>
-                    <a href="" className='text-decoration-none text-dark'>
+                    <Link to="/product" className='text-decoration-none text-dark'>
                       <h5 className='card-title'> Blazer</h5>
-                    </a>
+                    </Link>
                     <div className='price'>
                       <span className='text-muted text-decoration-line-through'>$100</span>
                       <span className='ms-2'>$80</span>
